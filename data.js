@@ -4,11 +4,11 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '11月';
-  var pickUpdated = '2026-11-28';
+  var pickUpdated = '2026-11-29';
   var picks = [
     { rank: '01', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.2%', up: 'いつもの約2.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
-    { rank: '02', site: 'ハピタス', name: 'JCBカードW', now: '20,000pt', usual: '8,957pt', up: 'いつもの約2.2倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
-    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '6,688P', up: 'いつもの約2.1倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
+    { rank: '02', site: 'ハピタス', name: 'JCBカードW', now: '20,000pt', usual: '9,188pt', up: 'いつもの約2.2倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
+    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '6,837P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
     { rank: '04', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.1%', up: 'いつもの約1.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' }
   ];
   // PICKUP-DATA-END
@@ -22,11 +22,11 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-11-28';
+  var feedUpdated = '2026-11-29';
   var feed = [
     { source: 'Instagram', date: '2026.11.27', isNew: true, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' },
     { source: 'Instagram', date: '2026.11.26', isNew: true, title: '飛行機で耳が痛くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgNDhVwtW47/' },
-    { source: 'Instagram', date: '2026.11.25', isNew: true, title: 'パスポート、7月から7,000円も安くなったって知っていましたか？', href: 'https://www.instagram.com/reel/DgKeu41PRWj/' },
+    { source: 'Instagram', date: '2026.11.25', isNew: false, title: 'パスポート、7月から7,000円も安くなったって知っていましたか？', href: 'https://www.instagram.com/reel/DgKeu41PRWj/' },
     { source: 'Instagram', date: '2026.11.24', isNew: false, title: '夜の飛行機、離着陸のときに機内が暗くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgH59cUiYVg/' },
     { source: 'Instagram', date: '2026.11.23', isNew: false, title: '窓側の席を選んだのに、窓がない…ってことがあるの、知っていましたか？', href: 'https://www.instagram.com/reel/DgFVI-SFcVn/' },
     { source: 'note', date: '2026.11.20', isNew: false, title: '手元の87,097JALマイルでファーストは取れる？座席オタクが5社を比較', href: 'https://note.com/kentytimes_com/n/n5b4f9135e7aa' },
