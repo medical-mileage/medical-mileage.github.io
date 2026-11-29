@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '11月';
-  var pickUpdated = '2026-11-29';
+  var pickUpdated = '2026-11-30';
   var picks = [
     { rank: '01', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.2%', up: 'いつもの約2.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
-    { rank: '02', site: 'ハピタス', name: 'JCBカードW', now: '20,000pt', usual: '9,188pt', up: 'いつもの約2.2倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
-    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '6,837P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
-    { rank: '04', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.1%', up: 'いつもの約1.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' }
+    { rank: '02', site: 'ハピタス', name: 'JCBカードW', now: '20,000pt', usual: '9,408pt', up: 'いつもの約2.1倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
+    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '6,980P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
+    { rank: '04', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.2%', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' }
   ];
   // PICKUP-DATA-END
 
@@ -22,10 +22,11 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-11-29';
+  var feedUpdated = '2026-11-30';
   var feed = [
+    { source: 'Instagram', date: '2026.11.29', isNew: true, title: '飛行機の窓、昔は四角かったって知っていましたか？', href: 'https://www.instagram.com/reel/DgUx586BV3g/' },
     { source: 'Instagram', date: '2026.11.27', isNew: true, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' },
-    { source: 'Instagram', date: '2026.11.26', isNew: true, title: '飛行機で耳が痛くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgNDhVwtW47/' },
+    { source: 'Instagram', date: '2026.11.26', isNew: false, title: '飛行機で耳が痛くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgNDhVwtW47/' },
     { source: 'Instagram', date: '2026.11.25', isNew: false, title: 'パスポート、7月から7,000円も安くなったって知っていましたか？', href: 'https://www.instagram.com/reel/DgKeu41PRWj/' },
     { source: 'Instagram', date: '2026.11.24', isNew: false, title: '夜の飛行機、離着陸のときに機内が暗くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgH59cUiYVg/' },
     { source: 'Instagram', date: '2026.11.23', isNew: false, title: '窓側の席を選んだのに、窓がない…ってことがあるの、知っていましたか？', href: 'https://www.instagram.com/reel/DgFVI-SFcVn/' },
@@ -34,8 +35,7 @@ window.SITE_DATA = (function () {
     { source: 'note', date: '2026.11.20', isNew: false, title: '【12月31日まで】Ponta→JALが25%増量「100P＝62マイル」交換前に確かめる5つのこと', href: 'https://note.com/kentytimes_com/n/n4b01cc8606c0' },
     { source: 'note', date: '2026.11.20', isNew: false, title: 'エコノミーの“当たり席”は座席番号より先に「機材」で決まる【2026年冬版】', href: 'https://note.com/kentytimes_com/n/n6fe4fb440f20' },
     { source: 'note', date: '2026.11.20', isNew: false, title: '【2026年冬版】ビジネスクラス座席指定ガイド｜5社9座席の選ぶべき列・避けたい列', href: 'https://note.com/kentytimes_com/n/nc1aa2210cec5' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: '【知らないと損】ANA・JALマイルの「期限と制度変更」5つを日付順に整理', href: 'https://note.com/kentytimes_com/n/nff3ad1af23e6' },
-    { source: 'Instagram', date: '2026.11.20', isNew: false, title: '乗り継ぎが11時間。', href: 'https://www.instagram.com/reel/Df9mwPQDmd_/' }
+    { source: 'note', date: '2026.11.20', isNew: false, title: '【知らないと損】ANA・JALマイルの「期限と制度変更」5つを日付順に整理', href: 'https://note.com/kentytimes_com/n/nff3ad1af23e6' }
   ];
   // FEED-DATA-END
 
