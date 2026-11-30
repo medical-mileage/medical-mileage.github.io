@@ -3,13 +3,13 @@
 window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
-  var pickMonth = '11月';
-  var pickUpdated = '2026-11-30';
+  var pickMonth = '12月';
+  var pickUpdated = '2026-12-01';
   var picks = [
-    { rank: '01', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.2%', up: 'いつもの約2.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
-    { rank: '02', site: 'ハピタス', name: 'JCBカードW', now: '20,000pt', usual: '9,408pt', up: 'いつもの約2.1倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
-    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '6,980P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
-    { rank: '04', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.2%', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' }
+    { rank: '01', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.3%', up: 'いつもの約2.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
+    { rank: '02', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.2%', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' },
+    { rank: '03', site: 'モッピー', name: 'JCBカードW', now: '12,000P', usual: '7,078P', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
+    { rank: '04', site: 'ハピタス', name: 'カタール航空', now: '2.8%', usual: '1.7%', up: 'いつもの約1.6倍', href: 'https://hapitas.jp/item/detail/itemid/92712' }
   ];
   // PICKUP-DATA-END
 
@@ -22,20 +22,20 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-11-30';
+  var feedUpdated = '2026-12-01';
   var feed = [
+    { source: 'note', date: '2026.12.01', isNew: true, title: '同じマイルでドア付き個室か扉なしか｜ビジネスクラス“機材ガチャ”の見抜き方【2026年冬版】', href: 'https://note.com/kentytimes_com/n/nad17c28dd8ef' },
+    { source: 'Instagram', date: '2026.11.30', isNew: true, title: 'エコノミーなのに、横になって寝られる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgXXMtoBohI/' },
+    { source: 'note', date: '2026.11.30', isNew: true, title: '【12/28締切】モッピーJAL実質80%｜広告1万Pは間に合う？還元率30日ログで判定', href: 'https://note.com/kentytimes_com/n/n7b0e8d58eb25' },
+    { source: 'note', date: '2026.11.30', isNew: true, title: '【実数公開】8.7万Ponta→約5.4万JALマイル｜12/31締切に間に合う交換ルート', href: 'https://note.com/kentytimes_com/n/n3aaf9d0abfb5' },
+    { source: 'note', date: '2026.11.30', isNew: true, title: '数千マイルじゃ何もできない？ロータスマイルの使い道8つを手元の5,770マイルで調べた', href: 'https://note.com/kentytimes_com/n/n0cc38f98b585' },
+    { source: 'note', date: '2026.11.30', isNew: true, title: 'ANA国内線「シンプル」は座席指定が24時間前から｜年末年始に損しない5つの確認', href: 'https://note.com/kentytimes_com/n/n201803317f33' },
     { source: 'Instagram', date: '2026.11.29', isNew: true, title: '飛行機の窓、昔は四角かったって知っていましたか？', href: 'https://www.instagram.com/reel/DgUx586BV3g/' },
-    { source: 'Instagram', date: '2026.11.27', isNew: true, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' },
+    { source: 'Instagram', date: '2026.11.27', isNew: false, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' },
     { source: 'Instagram', date: '2026.11.26', isNew: false, title: '飛行機で耳が痛くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgNDhVwtW47/' },
     { source: 'Instagram', date: '2026.11.25', isNew: false, title: 'パスポート、7月から7,000円も安くなったって知っていましたか？', href: 'https://www.instagram.com/reel/DgKeu41PRWj/' },
     { source: 'Instagram', date: '2026.11.24', isNew: false, title: '夜の飛行機、離着陸のときに機内が暗くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgH59cUiYVg/' },
-    { source: 'Instagram', date: '2026.11.23', isNew: false, title: '窓側の席を選んだのに、窓がない…ってことがあるの、知っていましたか？', href: 'https://www.instagram.com/reel/DgFVI-SFcVn/' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: '手元の87,097JALマイルでファーストは取れる？座席オタクが5社を比較', href: 'https://note.com/kentytimes_com/n/n5b4f9135e7aa' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: 'ドア付き新ビジネスクラス3社の登場時期｜2027年に乗るなら今どのマイルを貯める？', href: 'https://note.com/kentytimes_com/n/n36ff86c68d9b' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: '【12月31日まで】Ponta→JALが25%増量「100P＝62マイル」交換前に確かめる5つのこと', href: 'https://note.com/kentytimes_com/n/n4b01cc8606c0' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: 'エコノミーの“当たり席”は座席番号より先に「機材」で決まる【2026年冬版】', href: 'https://note.com/kentytimes_com/n/n6fe4fb440f20' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: '【2026年冬版】ビジネスクラス座席指定ガイド｜5社9座席の選ぶべき列・避けたい列', href: 'https://note.com/kentytimes_com/n/nc1aa2210cec5' },
-    { source: 'note', date: '2026.11.20', isNew: false, title: '【知らないと損】ANA・JALマイルの「期限と制度変更」5つを日付順に整理', href: 'https://note.com/kentytimes_com/n/nff3ad1af23e6' }
+    { source: 'Instagram', date: '2026.11.23', isNew: false, title: '窓側の席を選んだのに、窓がない…ってことがあるの、知っていましたか？', href: 'https://www.instagram.com/reel/DgFVI-SFcVn/' }
   ];
   // FEED-DATA-END
 
