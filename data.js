@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-04';
+  var pickUpdated = '2026-12-05';
   var picks = [
     { rank: '01', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.1%', up: 'いつもの約2.7倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
     { rank: '02', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.4%', up: 'いつもの約2.5倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
-    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,407P', up: 'いつもの約2.1倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
-    { rank: '04', site: 'ハピタス', name: 'リクルートカード', now: '4,500pt', usual: '2,398pt', up: 'いつもの約1.9倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' }
+    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,455P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
+    { rank: '04', site: 'ハピタス', name: 'JTB（海外）', now: '2.4%', usual: '1.2%', up: 'いつもの約2.0倍', href: 'https://hapitas.jp/item/detail/itemid/58872/' }
   ];
   // PICKUP-DATA-END
 
@@ -23,20 +23,20 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-04';
+  var feedUpdated = '2026-12-05';
   var feed = [
+    { source: 'Instagram', date: '2026.12.04', isNew: true, title: '日よけを下ろせない窓があるって、知っていましたか？', href: 'https://www.instagram.com/reel/Dghp4d0hctJ/' },
     { source: 'Instagram', date: '2026.12.03', isNew: true, title: '飛行機の通路側のひじ掛け、上がるって知っていましたか？', href: 'https://www.instagram.com/reel/DgfFF9mBbsV/' },
     { source: 'Instagram', date: '2026.12.02', isNew: true, title: '首まくら、いらないかも？', href: 'https://www.instagram.com/reel/DgcgSrvxEGb/' },
-    { source: 'Instagram', date: '2026.12.01', isNew: true, title: '窓から見える翼の先、なんで反り上がっているか知っていましたか？', href: 'https://www.instagram.com/reel/DgZ7jkpN_Gm/' },
-    { source: 'note', date: '2026.12.01', isNew: true, title: '同じマイルでドア付き個室か扉なしか｜ビジネスクラス“機材ガチャ”の見抜き方【2026年冬版】', href: 'https://note.com/kentytimes_com/n/nad17c28dd8ef' },
+    { source: 'Instagram', date: '2026.12.01', isNew: false, title: '窓から見える翼の先、なんで反り上がっているか知っていましたか？', href: 'https://www.instagram.com/reel/DgZ7jkpN_Gm/' },
+    { source: 'note', date: '2026.12.01', isNew: false, title: '同じマイルでドア付き個室か扉なしか｜ビジネスクラス“機材ガチャ”の見抜き方【2026年冬版】', href: 'https://note.com/kentytimes_com/n/nad17c28dd8ef' },
     { source: 'Instagram', date: '2026.11.30', isNew: false, title: 'エコノミーなのに、横になって寝られる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgXXMtoBohI/' },
     { source: 'note', date: '2026.11.30', isNew: false, title: '【12/28締切】モッピーJAL実質80%｜広告1万Pは間に合う？還元率30日ログで判定', href: 'https://note.com/kentytimes_com/n/n7b0e8d58eb25' },
     { source: 'note', date: '2026.11.30', isNew: false, title: '【実数公開】8.7万Ponta→約5.4万JALマイル｜12/31締切に間に合う交換ルート', href: 'https://note.com/kentytimes_com/n/n3aaf9d0abfb5' },
     { source: 'note', date: '2026.11.30', isNew: false, title: '数千マイルじゃ何もできない？ロータスマイルの使い道8つを手元の5,770マイルで調べた', href: 'https://note.com/kentytimes_com/n/n0cc38f98b585' },
     { source: 'note', date: '2026.11.30', isNew: false, title: 'ANA国内線「シンプル」は座席指定が24時間前から｜年末年始に損しない5つの確認', href: 'https://note.com/kentytimes_com/n/n201803317f33' },
     { source: 'Instagram', date: '2026.11.29', isNew: false, title: '飛行機の窓、昔は四角かったって知っていましたか？', href: 'https://www.instagram.com/reel/DgUx586BV3g/' },
-    { source: 'Instagram', date: '2026.11.27', isNew: false, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' },
-    { source: 'Instagram', date: '2026.11.26', isNew: false, title: '飛行機で耳が痛くなる理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgNDhVwtW47/' }
+    { source: 'Instagram', date: '2026.11.27', isNew: false, title: '機内でトマトジュースが人気な理由、知っていましたか？', href: 'https://www.instagram.com/reel/DgPoULRhc1C/' }
   ];
   // FEED-DATA-END
 
