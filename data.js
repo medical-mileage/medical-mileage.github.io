@@ -4,11 +4,11 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-05';
+  var pickUpdated = '2026-12-06';
   var picks = [
     { rank: '01', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.1%', up: 'いつもの約2.7倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
     { rank: '02', site: 'モッピー', name: 'カタール航空', now: '3.5%', usual: '1.4%', up: 'いつもの約2.5倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
-    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,455P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
+    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,500P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
     { rank: '04', site: 'ハピタス', name: 'JTB（海外）', now: '2.4%', usual: '1.2%', up: 'いつもの約2.0倍', href: 'https://hapitas.jp/item/detail/itemid/58872/' }
   ];
   // PICKUP-DATA-END
@@ -23,11 +23,11 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-05';
+  var feedUpdated = '2026-12-06';
   var feed = [
     { source: 'Instagram', date: '2026.12.04', isNew: true, title: '日よけを下ろせない窓があるって、知っていましたか？', href: 'https://www.instagram.com/reel/Dghp4d0hctJ/' },
     { source: 'Instagram', date: '2026.12.03', isNew: true, title: '飛行機の通路側のひじ掛け、上がるって知っていましたか？', href: 'https://www.instagram.com/reel/DgfFF9mBbsV/' },
-    { source: 'Instagram', date: '2026.12.02', isNew: true, title: '首まくら、いらないかも？', href: 'https://www.instagram.com/reel/DgcgSrvxEGb/' },
+    { source: 'Instagram', date: '2026.12.02', isNew: false, title: '首まくら、いらないかも？', href: 'https://www.instagram.com/reel/DgcgSrvxEGb/' },
     { source: 'Instagram', date: '2026.12.01', isNew: false, title: '窓から見える翼の先、なんで反り上がっているか知っていましたか？', href: 'https://www.instagram.com/reel/DgZ7jkpN_Gm/' },
     { source: 'note', date: '2026.12.01', isNew: false, title: '同じマイルでドア付き個室か扉なしか｜ビジネスクラス“機材ガチャ”の見抜き方【2026年冬版】', href: 'https://note.com/kentytimes_com/n/nad17c28dd8ef' },
     { source: 'Instagram', date: '2026.11.30', isNew: false, title: 'エコノミーなのに、横になって寝られる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgXXMtoBohI/' },
