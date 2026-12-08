@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-08';
+  var pickUpdated = '2026-12-09';
   var picks = [
     { rank: '01', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.2%', up: 'いつもの約2.5倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '02', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '7,914P', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
+    { rank: '02', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '8,017P', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
     { rank: '03', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.4%', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' },
-    { rank: '04', site: 'モッピー', name: '三井住友銀行 Olive', now: '18,000P', usual: '11,879P', up: 'いつもの約1.5倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' }
+    { rank: '04', site: 'モッピー', name: '三井住友銀行 Olive', now: '18,000P', usual: '11,983P', up: 'いつもの約1.5倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' }
   ];
   // PICKUP-DATA-END
 
@@ -23,8 +23,9 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-08';
+  var feedUpdated = '2026-12-09';
   var feed = [
+    { source: 'Instagram', date: '2026.12.08', isNew: true, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
     { source: 'Instagram', date: '2026.12.07', isNew: true, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
     { source: 'Instagram', date: '2026.12.06', isNew: true, title: 'エコノミーに、3段ベッドができるって知っていましたか？', href: 'https://www.instagram.com/reel/DgmzeMcxwJt/' },
     { source: 'Instagram', date: '2026.12.04', isNew: false, title: '日よけを下ろせない窓があるって、知っていましたか？', href: 'https://www.instagram.com/reel/Dghp4d0hctJ/' },
@@ -35,8 +36,7 @@ window.SITE_DATA = (function () {
     { source: 'Instagram', date: '2026.11.30', isNew: false, title: 'エコノミーなのに、横になって寝られる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgXXMtoBohI/' },
     { source: 'note', date: '2026.11.30', isNew: false, title: '【12/28締切】モッピーJAL実質80%｜広告1万Pは間に合う？還元率30日ログで判定', href: 'https://note.com/kentytimes_com/n/n7b0e8d58eb25' },
     { source: 'note', date: '2026.11.30', isNew: false, title: '【実数公開】8.7万Ponta→約5.4万JALマイル｜12/31締切に間に合う交換ルート', href: 'https://note.com/kentytimes_com/n/n3aaf9d0abfb5' },
-    { source: 'note', date: '2026.11.30', isNew: false, title: '数千マイルじゃ何もできない？ロータスマイルの使い道8つを手元の5,770マイルで調べた', href: 'https://note.com/kentytimes_com/n/n0cc38f98b585' },
-    { source: 'note', date: '2026.11.30', isNew: false, title: 'ANA国内線「シンプル」は座席指定が24時間前から｜年末年始に損しない5つの確認', href: 'https://note.com/kentytimes_com/n/n201803317f33' }
+    { source: 'note', date: '2026.11.30', isNew: false, title: '数千マイルじゃ何もできない？ロータスマイルの使い道8つを手元の5,770マイルで調べた', href: 'https://note.com/kentytimes_com/n/n0cc38f98b585' }
   ];
   // FEED-DATA-END
 
