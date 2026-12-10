@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-10';
+  var pickUpdated = '2026-12-11';
   var picks = [
     { rank: '01', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.2%', up: 'いつもの約2.5倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '02', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '8,117P', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
+    { rank: '02', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '8,213P', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
     { rank: '03', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.4%', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' },
-    { rank: '04', site: 'モッピー', name: '三井住友銀行 Olive', now: '18,000P', usual: '12,083P', up: 'いつもより約49%アップ', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' }
+    { rank: '04', site: 'ハピタス', name: 'リクルートカード', now: '4,000pt', usual: '2,408pt', up: 'いつもの約1.7倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' }
   ];
   // PICKUP-DATA-END
 
@@ -23,11 +23,11 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-10';
+  var feedUpdated = '2026-12-11';
   var feed = [
     { source: 'Instagram', date: '2026.12.09', isNew: true, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
     { source: 'Instagram', date: '2026.12.08', isNew: true, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
-    { source: 'Instagram', date: '2026.12.07', isNew: true, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
+    { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
     { source: 'Instagram', date: '2026.12.06', isNew: false, title: 'エコノミーに、3段ベッドができるって知っていましたか？', href: 'https://www.instagram.com/reel/DgmzeMcxwJt/' },
     { source: 'Instagram', date: '2026.12.04', isNew: false, title: '日よけを下ろせない窓があるって、知っていましたか？', href: 'https://www.instagram.com/reel/Dghp4d0hctJ/' },
     { source: 'Instagram', date: '2026.12.03', isNew: false, title: '飛行機の通路側のひじ掛け、上がるって知っていましたか？', href: 'https://www.instagram.com/reel/DgfFF9mBbsV/' },
