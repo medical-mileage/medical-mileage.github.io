@@ -23,10 +23,10 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-11';
+  var feedUpdated = '2026-12-12';
   var feed = [
     { source: 'Instagram', date: '2026.12.09', isNew: true, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
-    { source: 'Instagram', date: '2026.12.08', isNew: true, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
+    { source: 'Instagram', date: '2026.12.08', isNew: false, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
     { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
     { source: 'Instagram', date: '2026.12.06', isNew: false, title: 'エコノミーに、3段ベッドができるって知っていましたか？', href: 'https://www.instagram.com/reel/DgmzeMcxwJt/' },
     { source: 'Instagram', date: '2026.12.04', isNew: false, title: '日よけを下ろせない窓があるって、知っていましたか？', href: 'https://www.instagram.com/reel/Dghp4d0hctJ/' },
