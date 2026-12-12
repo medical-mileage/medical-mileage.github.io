@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-11';
+  var pickUpdated = '2026-12-13';
   var picks = [
-    { rank: '01', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.2%', up: 'いつもの約2.5倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '02', site: 'モッピー', name: 'JCBカードW', now: '14,000P', usual: '8,213P', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=140425' },
-    { rank: '03', site: 'モッピー', name: 'Skyscanner（ホテル）', now: '4.0%', usual: '2.4%', up: 'いつもの約1.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6830' },
-    { rank: '04', site: 'ハピタス', name: 'リクルートカード', now: '4,000pt', usual: '2,408pt', up: 'いつもの約1.7倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' }
+    { rank: '01', site: 'モッピー', name: 'JTB（海外）', now: '2.5%', usual: '1.0%', up: 'いつもの約2.5倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6318' },
+    { rank: '02', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.3%', up: 'いつもの約2.3倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
+    { rank: '03', site: 'モッピー', name: 'JTB（国内）', now: '4.0%', usual: '1.8%', up: 'いつもの約2.2倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=1820' },
+    { rank: '04', site: 'ハピタス', name: 'ビックカメラ.com', now: '4.0%', usual: '2.3%', up: 'いつもの約1.7倍', href: 'https://hapitas.jp/item/detail/itemid/41471/' }
   ];
   // PICKUP-DATA-END
 
@@ -23,9 +23,9 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-12';
+  var feedUpdated = '2026-12-13';
   var feed = [
-    { source: 'Instagram', date: '2026.12.09', isNew: true, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
+    { source: 'Instagram', date: '2026.12.09', isNew: false, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
     { source: 'Instagram', date: '2026.12.08', isNew: false, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
     { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
     { source: 'Instagram', date: '2026.12.06', isNew: false, title: 'エコノミーに、3段ベッドができるって知っていましたか？', href: 'https://www.instagram.com/reel/DgmzeMcxwJt/' },
