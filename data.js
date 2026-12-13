@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-13';
+  var pickUpdated = '2026-12-14';
   var picks = [
     { rank: '01', site: 'モッピー', name: 'JTB（海外）', now: '2.5%', usual: '1.0%', up: 'いつもの約2.5倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6318' },
     { rank: '02', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.3%', up: 'いつもの約2.3倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
     { rank: '03', site: 'モッピー', name: 'JTB（国内）', now: '4.0%', usual: '1.8%', up: 'いつもの約2.2倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=1820' },
-    { rank: '04', site: 'ハピタス', name: 'ビックカメラ.com', now: '4.0%', usual: '2.3%', up: 'いつもの約1.7倍', href: 'https://hapitas.jp/item/detail/itemid/41471/' }
+    { rank: '04', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.4%', up: 'いつもの約2.1倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' }
   ];
   // PICKUP-DATA-END
 
@@ -23,8 +23,9 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-13';
+  var feedUpdated = '2026-12-14';
   var feed = [
+    { source: 'Instagram', date: '2026.12.13', isNew: true, title: 'エコノミーの1列を、まるごとベッドにできるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg41CV-OLTZ/' },
     { source: 'Instagram', date: '2026.12.09', isNew: false, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
     { source: 'Instagram', date: '2026.12.08', isNew: false, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
     { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
@@ -35,8 +36,7 @@ window.SITE_DATA = (function () {
     { source: 'Instagram', date: '2026.12.01', isNew: false, title: '窓から見える翼の先、なんで反り上がっているか知っていましたか？', href: 'https://www.instagram.com/reel/DgZ7jkpN_Gm/' },
     { source: 'note', date: '2026.12.01', isNew: false, title: '同じマイルでドア付き個室か扉なしか｜ビジネスクラス“機材ガチャ”の見抜き方【2026年冬版】', href: 'https://note.com/kentytimes_com/n/nad17c28dd8ef' },
     { source: 'Instagram', date: '2026.11.30', isNew: false, title: 'エコノミーなのに、横になって寝られる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgXXMtoBohI/' },
-    { source: 'note', date: '2026.11.30', isNew: false, title: '【12/28締切】モッピーJAL実質80%｜広告1万Pは間に合う？還元率30日ログで判定', href: 'https://note.com/kentytimes_com/n/n7b0e8d58eb25' },
-    { source: 'note', date: '2026.11.30', isNew: false, title: '【実数公開】8.7万Ponta→約5.4万JALマイル｜12/31締切に間に合う交換ルート', href: 'https://note.com/kentytimes_com/n/n3aaf9d0abfb5' }
+    { source: 'note', date: '2026.11.30', isNew: false, title: '【12/28締切】モッピーJAL実質80%｜広告1万Pは間に合う？還元率30日ログで判定', href: 'https://note.com/kentytimes_com/n/n7b0e8d58eb25' }
   ];
   // FEED-DATA-END
 
