@@ -4,11 +4,11 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-19';
+  var pickUpdated = '2026-12-20';
   var picks = [
-    { rank: '01', site: 'ハピタス', name: 'Trip.com（航空券）', now: '3.0%', usual: '1.3%', up: 'いつもの約2.3倍', href: 'https://hapitas.jp/item/detail/itemid/92360' },
+    { rank: '01', site: 'ハピタス', name: 'Apple公式サイト', now: '4.0%', usual: '1.7%', up: 'いつもの約2.4倍', href: 'https://hapitas.jp/item/detail/itemid/73279' },
     { rank: '02', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.4%', up: 'いつもの約2.1倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,464P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
+    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,500P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
     { rank: '04', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' }
   ];
   // PICKUP-DATA-END
@@ -23,13 +23,13 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-19';
+  var feedUpdated = '2026-12-20';
   var feed = [
     { source: 'Instagram', date: '2026.12.18', isNew: true, title: '【保存版】エコノミーで横になれる席、5つ知っていますか？', href: 'https://www.instagram.com/reel/DhFtAscusb5/' },
     { source: 'Instagram', date: '2026.12.17', isNew: true, title: '同じJALのビジネスクラスでも、ドアがあるのは1機種だけって知っていましたか？', href: 'https://www.instagram.com/reel/DhDINzJyP6c/' },
-    { source: 'note', date: '2026.12.16', isNew: true, title: '【還元率ログ30日】年末年始のポイ活、連休まで待つと得する案件・損する案件', href: 'https://note.com/kentytimes_com/n/n6eebd94cbdc6' },
-    { source: 'note', date: '2026.12.16', isNew: true, title: '「ポイ活は土日」は半分だけ正解｜還元率ログ30日で見えた金曜の上げと月曜の下げ', href: 'https://note.com/kentytimes_com/n/n90667046bf26' },
-    { source: 'Instagram', date: '2026.12.16', isNew: true, title: 'エコノミーで、2人で横になれる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhAjeS9OV_9/' },
+    { source: 'note', date: '2026.12.16', isNew: false, title: '【還元率ログ30日】年末年始のポイ活、連休まで待つと得する案件・損する案件', href: 'https://note.com/kentytimes_com/n/n6eebd94cbdc6' },
+    { source: 'note', date: '2026.12.16', isNew: false, title: '「ポイ活は土日」は半分だけ正解｜還元率ログ30日で見えた金曜の上げと月曜の下げ', href: 'https://note.com/kentytimes_com/n/n90667046bf26' },
+    { source: 'Instagram', date: '2026.12.16', isNew: false, title: 'エコノミーで、2人で横になれる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhAjeS9OV_9/' },
     { source: 'Instagram', date: '2026.12.15', isNew: false, title: '窓がないのに、外が見える席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg9-oaORwNn/' },
     { source: 'Instagram', date: '2026.12.14', isNew: false, title: 'ビジネスクラスなのに、背もたれが倒れない席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg7Z1OHBMs4/' },
     { source: 'Instagram', date: '2026.12.13', isNew: false, title: 'エコノミーの1列を、まるごとベッドにできるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg41CV-OLTZ/' },
