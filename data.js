@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-20';
+  var pickUpdated = '2026-12-21';
   var picks = [
-    { rank: '01', site: 'ハピタス', name: 'Apple公式サイト', now: '4.0%', usual: '1.7%', up: 'いつもの約2.4倍', href: 'https://hapitas.jp/item/detail/itemid/73279' },
+    { rank: '01', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.4%', up: 'いつもの約2.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
     { rank: '02', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.4%', up: 'いつもの約2.1倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '03', site: 'モッピー', name: 'リクルートカード', now: '5,000P', usual: '2,500P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
-    { rank: '04', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' }
+    { rank: '03', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
+    { rank: '04', site: 'モッピー', name: '三井住友銀行 Olive', now: '24,000P', usual: '13,414P', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' }
   ];
   // PICKUP-DATA-END
 
@@ -23,10 +23,11 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-20';
+  var feedUpdated = '2026-12-21';
   var feed = [
+    { source: 'Instagram', date: '2026.12.20', isNew: true, title: '飛行機の中に、寝室とシャワーがある部屋があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhK2tlPBTGf/' },
     { source: 'Instagram', date: '2026.12.18', isNew: true, title: '【保存版】エコノミーで横になれる席、5つ知っていますか？', href: 'https://www.instagram.com/reel/DhFtAscusb5/' },
-    { source: 'Instagram', date: '2026.12.17', isNew: true, title: '同じJALのビジネスクラスでも、ドアがあるのは1機種だけって知っていましたか？', href: 'https://www.instagram.com/reel/DhDINzJyP6c/' },
+    { source: 'Instagram', date: '2026.12.17', isNew: false, title: '同じJALのビジネスクラスでも、ドアがあるのは1機種だけって知っていましたか？', href: 'https://www.instagram.com/reel/DhDINzJyP6c/' },
     { source: 'note', date: '2026.12.16', isNew: false, title: '【還元率ログ30日】年末年始のポイ活、連休まで待つと得する案件・損する案件', href: 'https://note.com/kentytimes_com/n/n6eebd94cbdc6' },
     { source: 'note', date: '2026.12.16', isNew: false, title: '「ポイ活は土日」は半分だけ正解｜還元率ログ30日で見えた金曜の上げと月曜の下げ', href: 'https://note.com/kentytimes_com/n/n90667046bf26' },
     { source: 'Instagram', date: '2026.12.16', isNew: false, title: 'エコノミーで、2人で横になれる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhAjeS9OV_9/' },
@@ -35,8 +36,7 @@ window.SITE_DATA = (function () {
     { source: 'Instagram', date: '2026.12.13', isNew: false, title: 'エコノミーの1列を、まるごとベッドにできるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg41CV-OLTZ/' },
     { source: 'Instagram', date: '2026.12.09', isNew: false, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
     { source: 'Instagram', date: '2026.12.08', isNew: false, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' },
-    { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' },
-    { source: 'Instagram', date: '2026.12.06', isNew: false, title: 'エコノミーに、3段ベッドができるって知っていましたか？', href: 'https://www.instagram.com/reel/DgmzeMcxwJt/' }
+    { source: 'Instagram', date: '2026.12.07', isNew: false, title: '飛行機に、後ろ向きに座る席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DgpYYW-RgMm/' }
   ];
   // FEED-DATA-END
 
