@@ -4,11 +4,11 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-22';
+  var pickUpdated = '2026-12-23';
   var picks = [
     { rank: '01', site: 'モッピー', name: 'Trip.com（航空券）', now: '3.0%', usual: '1.0%', up: 'いつもの約3.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=4876' },
-    { rank: '02', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.4%', up: 'いつもの約2.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
-    { rank: '03', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
+    { rank: '02', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.5%', up: 'いつもの約2.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
+    { rank: '03', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.6%', up: 'いつもの約1.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' },
     { rank: '04', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://hapitas.jp/item/detail/itemid/40766' }
   ];
   // PICKUP-DATA-END
@@ -23,8 +23,9 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-22';
+  var feedUpdated = '2026-12-23';
   var feed = [
+    { source: 'Instagram', date: '2026.12.22', isNew: true, title: '飛行機の天井裏に、秘密のベッドがあるって知っていましたか？', href: 'https://www.instagram.com/reel/DhQAMKxhobN/' },
     { source: 'Instagram', date: '2026.12.21', isNew: true, title: 'ビジネスクラスなのに、ダブルベッドになる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhNbZuGCb-8/' },
     { source: 'Instagram', date: '2026.12.20', isNew: true, title: '飛行機の中に、寝室とシャワーがある部屋があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhK2tlPBTGf/' },
     { source: 'Instagram', date: '2026.12.18', isNew: false, title: '【保存版】エコノミーで横になれる席、5つ知っていますか？', href: 'https://www.instagram.com/reel/DhFtAscusb5/' },
@@ -35,8 +36,7 @@ window.SITE_DATA = (function () {
     { source: 'Instagram', date: '2026.12.15', isNew: false, title: '窓がないのに、外が見える席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg9-oaORwNn/' },
     { source: 'Instagram', date: '2026.12.14', isNew: false, title: 'ビジネスクラスなのに、背もたれが倒れない席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg7Z1OHBMs4/' },
     { source: 'Instagram', date: '2026.12.13', isNew: false, title: 'エコノミーの1列を、まるごとベッドにできるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg41CV-OLTZ/' },
-    { source: 'Instagram', date: '2026.12.09', isNew: false, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' },
-    { source: 'Instagram', date: '2026.12.08', isNew: false, title: '足元が広い最前列の席、実は「ないもの」が3つあるって知っていましたか？', href: 'https://www.instagram.com/reel/Dgr9DyIBCaC/' }
+    { source: 'Instagram', date: '2026.12.09', isNew: false, title: 'リクライニングしても、後ろの人を気にしなくていい席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dguh2xVhu6M/' }
   ];
   // FEED-DATA-END
 
