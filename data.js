@@ -6,10 +6,10 @@ window.SITE_DATA = (function () {
   var pickMonth = '12月';
   var pickUpdated = '2026-12-25';
   var picks = [
-    { rank: '01', site: 'モッピー', name: 'Trip.com（航空券）', now: '3.0%', usual: '1.1%', up: 'いつもの約2.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=4876' },
-    { rank: '02', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.5%', up: 'いつもの約2.7倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
-    { rank: '03', site: 'ハピタス', name: '楽天トラベル', now: '3.0%', usual: '1.5%', up: 'いつもの約2.0倍', href: 'https://hapitas.jp/item/detail/itemid/40766' },
-    { rank: '04', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.6%', up: 'いつもの約1.9倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' }
+    { rank: '01', site: 'モッピー', name: 'Trip.com（航空券）', now: '3.0%', usual: '0.6%', up: 'ふだんの約5.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=4876' },
+    { rank: '02', site: 'モッピー', name: 'リクルートカード', now: '4,000P', usual: '1,000P', up: 'ふだんの約4.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
+    { rank: '03', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.0%', up: 'ふだんの約4.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
+    { rank: '04', site: 'ハピタス', name: 'リクルートカード', now: '4,000pt', usual: '1,100pt', up: 'ふだんの約3.6倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' }
   ];
   // PICKUP-DATA-END
 
