@@ -86,7 +86,7 @@
     return '<div class="pick"><div class="pick-top"><span class="latin pick-rank">' + esc(k.rank) + '</span><span class="pick-site">' + esc(k.site) + '</span></div>' +
       '<div class="serif pick-name">' + esc(k.name) + '</div>' +
       '<div class="pick-nums"><div><small>いまの還元</small><span class="pick-now">' + esc(k.now) + '</span></div><div><small>ふだん</small><span class="pick-usual">' + esc(k.usual) + '</span></div></div>' +
-      '<div class="pick-up">' + esc(k.up) + '</div>' +
+      '<div class="pick-up">' + esc(String(k.up).replace(/^いつも/, 'ふだん')) + '</div>' +
       '<a class="btn-gold" href="' + esc(k.href) + '" target="_blank" rel="noopener">' + esc(k.site) + 'で見る</a></div>';
   }).join('');
 
