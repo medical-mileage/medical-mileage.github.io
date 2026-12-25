@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-25';
+  var pickUpdated = '2026-12-26';
   var picks = [
     { rank: '01', site: 'モッピー', name: 'Trip.com（航空券）', now: '3.0%', usual: '0.6%', up: 'ふだんの約5.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=4876' },
     { rank: '02', site: 'モッピー', name: 'リクルートカード', now: '4,000P', usual: '1,000P', up: 'ふだんの約4.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=123793' },
-    { rank: '03', site: 'モッピー', name: 'Apple公式サイト', now: '4.0%', usual: '1.0%', up: 'ふだんの約4.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6716' },
-    { rank: '04', site: 'ハピタス', name: 'リクルートカード', now: '4,000pt', usual: '1,100pt', up: 'ふだんの約3.6倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' }
+    { rank: '03', site: 'ハピタス', name: 'リクルートカード', now: '4,000pt', usual: '1,100pt', up: 'ふだんの約3.6倍', href: 'https://hapitas.jp/item/detail/itemid/49829/' },
+    { rank: '04', site: 'モッピー', name: 'カタール航空', now: '3.0%', usual: '1.0%', up: 'ふだんの約3.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=6749' }
   ];
   // PICKUP-DATA-END
 
@@ -23,20 +23,20 @@ window.SITE_DATA = (function () {
   // INVITE-DATA-END
 
   // FEED-DATA-START（Instagram・noteの新着。毎日自動更新。新しい順）
-  var feedUpdated = '2026-12-25';
+  var feedUpdated = '2026-12-26';
   var feed = [
+    { source: 'note', date: '2026.12.25', isNew: true, title: '【1月1日から100Wh】年末年始の帰りの便で持ち込めないモバイルバッテリーの見分け方', href: 'https://note.com/kentytimes_com/n/n724cf42e8e70' },
+    { source: 'note', date: '2026.12.25', isNew: true, title: '【大雪で欠航】ホテル代は原則自腹。欠航前に手数料0円で動く方法｜国内線6社のルール', href: 'https://note.com/kentytimes_com/n/nf87c2c937583' },
+    { source: 'Instagram', date: '2026.12.25', isNew: true, title: '年末年始の飛行機、席を選ぶ前に知っておきたい5つ、知っていますか？', href: 'https://www.instagram.com/reel/DhXukzGt2HP/' },
     { source: 'Instagram', date: '2026.12.24', isNew: true, title: 'エコノミーの1列がベッドになる席、ユナイテッド航空にも来るって知っていましたか？', href: 'https://www.instagram.com/reel/DhVJx_HgERG/' },
     { source: 'Instagram', date: '2026.12.23', isNew: true, title: '同じ787のエコノミーでも、横に並ぶ席の数が違うって知っていましたか？', href: 'https://www.instagram.com/reel/DhSk_KQPAAO/' },
-    { source: 'Instagram', date: '2026.12.22', isNew: true, title: '飛行機の天井裏に、秘密のベッドがあるって知っていましたか？', href: 'https://www.instagram.com/reel/DhQAMKxhobN/' },
+    { source: 'Instagram', date: '2026.12.22', isNew: false, title: '飛行機の天井裏に、秘密のベッドがあるって知っていましたか？', href: 'https://www.instagram.com/reel/DhQAMKxhobN/' },
     { source: 'Instagram', date: '2026.12.21', isNew: false, title: 'ビジネスクラスなのに、ダブルベッドになる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhNbZuGCb-8/' },
     { source: 'Instagram', date: '2026.12.20', isNew: false, title: '飛行機の中に、寝室とシャワーがある部屋があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhK2tlPBTGf/' },
     { source: 'Instagram', date: '2026.12.18', isNew: false, title: '【保存版】エコノミーで横になれる席、5つ知っていますか？', href: 'https://www.instagram.com/reel/DhFtAscusb5/' },
     { source: 'Instagram', date: '2026.12.17', isNew: false, title: '同じJALのビジネスクラスでも、ドアがあるのは1機種だけって知っていましたか？', href: 'https://www.instagram.com/reel/DhDINzJyP6c/' },
     { source: 'note', date: '2026.12.16', isNew: false, title: '【還元率ログ30日】年末年始のポイ活、連休まで待つと得する案件・損する案件', href: 'https://note.com/kentytimes_com/n/n6eebd94cbdc6' },
-    { source: 'note', date: '2026.12.16', isNew: false, title: '「ポイ活は土日」は半分だけ正解｜還元率ログ30日で見えた金曜の上げと月曜の下げ', href: 'https://note.com/kentytimes_com/n/n90667046bf26' },
-    { source: 'Instagram', date: '2026.12.16', isNew: false, title: 'エコノミーで、2人で横になれる席があるって知っていましたか？', href: 'https://www.instagram.com/reel/DhAjeS9OV_9/' },
-    { source: 'Instagram', date: '2026.12.15', isNew: false, title: '窓がないのに、外が見える席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg9-oaORwNn/' },
-    { source: 'Instagram', date: '2026.12.14', isNew: false, title: 'ビジネスクラスなのに、背もたれが倒れない席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dg7Z1OHBMs4/' }
+    { source: 'note', date: '2026.12.16', isNew: false, title: '「ポイ活は土日」は半分だけ正解｜還元率ログ30日で見えた金曜の上げと月曜の下げ', href: 'https://note.com/kentytimes_com/n/n90667046bf26' }
   ];
   // FEED-DATA-END
 
