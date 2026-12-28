@@ -15,11 +15,13 @@
     at: 'M16 12a4 4 0 1 1-1.2-2.8M16 8v5a2.5 2.5 0 0 0 5 0v-1a9 9 0 1 0-3.5 7.1',
     pen: 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4',
     people: 'M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21v-1a6 6 0 0 1 12 0v1M16 3.5a4 4 0 0 1 0 7.5M22 21v-1a6 6 0 0 0-4-5.6',
-    bag: 'M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2'
+    bag: 'M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2',
+    play: 'M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zM10 9l5 3-5 3z'
   };
   var SNS = [
     { name: 'Instagram', desc: '旅とマイルの写真・図解', icon: ICON.camera, href: 'https://www.instagram.com/medical_mileage/' },
     { name: 'Threads', desc: '航空券セール・航空ニュース速報', icon: ICON.at, href: 'https://www.threads.com/@medical_mileage' },
+    { name: 'YouTube', desc: '搭乗記・旅とホテルのVlog', icon: ICON.play, href: 'https://www.youtube.com/@medical_mileage' },
     { name: 'note', desc: 'ポイ活解説・搭乗記', icon: ICON.pen, href: 'https://note.com/kentytimes_com' },
     { name: 'Facebook', desc: '旅とマイルの写真・図解', icon: ICON.people, href: 'https://www.facebook.com/profile.php?id=61590766454202' },
     { name: '楽天ROOM', desc: '旅・飛行機グッズ', icon: ICON.bag, href: 'https://room.rakuten.co.jp/room_0b385471fb/items' }
