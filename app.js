@@ -18,10 +18,12 @@
     bag: 'M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2',
     play: 'M3 8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3zM10 9l5 3-5 3z'
   };
+  // YouTube：live を false にすると「準備中」の表示に戻り、リンクにしない（2026-12-28 チャンネル開設）
+  var YOUTUBE = { url: 'https://www.youtube.com/@medical_mileage', live: true };
   var SNS = [
     { name: 'Instagram', desc: '旅とマイルの写真・図解', icon: ICON.camera, href: 'https://www.instagram.com/medical_mileage/' },
     { name: 'Threads', desc: '航空券セール・航空ニュース速報', icon: ICON.at, href: 'https://www.threads.com/@medical_mileage' },
-    { name: 'YouTube', desc: '搭乗記・旅とホテルのVlog', icon: ICON.play, href: 'https://www.youtube.com/@medical_mileage' },
+    { name: 'YouTube', desc: '搭乗記・旅とホテルのVlog', icon: ICON.play, href: YOUTUBE.url, soon: !YOUTUBE.live },
     { name: 'note', desc: 'ポイ活解説・搭乗記', icon: ICON.pen, href: 'https://note.com/kentytimes_com' },
     { name: 'Facebook', desc: '旅とマイルの写真・図解', icon: ICON.people, href: 'https://www.facebook.com/profile.php?id=61590766454202' },
     { name: '楽天ROOM', desc: '旅・飛行機グッズ', icon: ICON.bag, href: 'https://room.rakuten.co.jp/room_0b385471fb/items' }
@@ -49,10 +51,20 @@
 
   // ---- SNS ----
   $('sns-grid').innerHTML = SNS.map(function (s) {
-    return '<a class="sns-item" href="' + esc(s.href) + '" target="_blank" rel="noopener">' +
-      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B524D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + s.icon + '"/></svg>' +
+    var icon = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B524D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + s.icon + '"/></svg>';
+    if (s.soon) return '<div class="sns-item is-soon">' + icon + '<b>' + esc(s.name) + '<span class="soon">準備中</span></b><span>' + esc(s.desc) + '</span></div>';
+    return '<a class="sns-item" href="' + esc(s.href) + '" target="_blank" rel="noopener">' + icon +
       '<b>' + esc(s.name) + '</b><span>' + esc(s.desc) + '</span></a>';
   }).join('');
+
+  // ---- YouTube のボタン ----
+  var ytCta = $('yt-cta');
+  if (ytCta) {
+    var ytIcon = '<svg width="20" height="14" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="currentColor" opacity=".25"/><path d="M14 7l8 5-8 5z" fill="currentColor"/></svg>';
+    ytCta.innerHTML = YOUTUBE.live
+      ? '<a class="btn-yt" href="' + esc(YOUTUBE.url) + '" target="_blank" rel="noopener">' + ytIcon + 'YouTubeでチャンネルを見る</a>'
+      : '<span class="btn-yt" aria-disabled="true">' + ytIcon + 'YouTubeチャンネル</span><span class="yt-status">まもなく開設します</span>';
+  }
 
   // ---- 新着 ----
   var feed = D.feed || [];

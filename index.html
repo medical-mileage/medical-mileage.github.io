@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="p:domain_verify" content="29982003fde0f7e17d5bde25ece759fe"/>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>けと｜医学生マイラー｜ポイ活・マイル・友達紹介リンク</title>
-<meta name="description" content="ポイ活・マイル・航空券セール情報と、モッピー・ハピタスなどの友達紹介リンクをまとめたサイトです。">
+<meta name="description" content="ポイ活・マイル・航空券セール情報と、モッピー・ハピタスなどの友達紹介リンクをまとめたサイトです。YouTubeチャンネル「けと｜医学生マイラーの旅」も開設しました。">
+<meta name="theme-color" content="#062A27">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="けと｜医学生マイラー">
 <meta property="og:title" content="けと｜医学生マイラー">
@@ -18,13 +19,35 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-tall-a.jpg" media="(max-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="assets/hero-wide-a.jpg" media="(min-aspect-ratio: 1/1)">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
 <script src="data.js" defer></script>
 <script src="app.js" defer></script>
+<script src="fx.js" defer></script>
 </head>
-<body>
+<body class="home">
 
-<header class="site-header">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- 上から見た旅客機（特定の会社の機体ではない）。機首が上 -->
+    <linearGradient id="g-body" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#D9D3C4"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9D3C4"/></linearGradient>
+    <linearGradient id="g-wing" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F7F4EC"/><stop offset="1" stop-color="#CFC8B8"/></linearGradient>
+    <symbol id="plane-top" viewBox="0 0 200 220">
+      <path fill="url(#g-wing)" d="M107,78 L194,122 Q198,124 197,131 L150,118 L107,114 Z M93,78 L6,122 Q2,124 3,131 L50,118 L93,114 Z"/>
+      <path fill="url(#g-wing)" d="M106,168 L139,187 Q141,189 140,194 L106,186 Z M94,168 L61,187 Q59,189 60,194 L94,186 Z"/>
+      <rect x="133" y="80" width="10" height="27" rx="5" fill="#C9C1AF"/><rect x="57" y="80" width="10" height="27" rx="5" fill="#C9C1AF"/>
+      <rect x="134.5" y="80" width="7" height="3" rx="1.5" fill="#6D6A63"/><rect x="58.5" y="80" width="7" height="3" rx="1.5" fill="#6D6A63"/>
+      <path fill="url(#g-body)" d="M100,4 C104.6,4 107,12 107,26 L107,180 C107,192 104,203 100,213 C96,203 93,192 93,180 L93,26 C93,12 95.4,4 100,4 Z"/>
+      <path fill="#0B524D" d="M100,182 L101.6,214 L100,216 L98.4,214 Z"/>
+    </symbol>
+    <symbol id="plane-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="site-header">
   <div class="wrap header-row">
     <a href="#top" class="logo serif">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
@@ -39,6 +62,7 @@
       <a href="#pickup">今月の案件</a>
       <a href="#invite">友達紹介</a>
       <a href="#reviews" class="nav-reviews">搭乗記</a>
+      <a href="#youtube">YouTube</a>
       <a href="#profile">プロフィール</a>
       <a href="#sns" class="nav-follow">FOLLOW</a>
     </nav>
@@ -48,19 +72,35 @@
     <a href="#pickup">今月の高還元案件</a>
     <a href="#invite">友達紹介リンク</a>
     <a href="#reviews" class="nav-reviews">搭乗記</a>
+    <a href="#youtube">YouTube</a>
     <a href="#guide">はじめての方へ</a>
     <a href="#tool">無料ツール</a>
     <a href="#profile">プロフィール</a>
     <a href="#sns" class="nav-mobile-cta">SNSをフォロー</a>
   </nav>
+  <div class="flightbar" aria-hidden="true"><span class="flightbar-line"></span><svg class="flightbar-plane"><use href="#plane-icon"/></svg></div>
 </header>
 
 <main>
-<section id="top" class="hero">
-  <div class="wrap hero-row">
-    <div class="hero-copy">
+<!-- ===== トップ：羽田空港の3D（スクロールで降りていき、1機が離陸する） ===== -->
+<section id="top" class="hero3d" data-scene="hero">
+  <div class="hero-stage">
+    <picture class="hero-poster hero-poster-a">
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/hero-tall-a.jpg">
+      <img src="assets/hero-wide-a.jpg" alt="夕暮れの羽田空港を上空から見た3Dの景色（地図データはOpenStreetMap、飛行機・灯りはイメージ）">
+    </picture>
+    <picture class="hero-poster hero-poster-b" aria-hidden="true">
+      <source media="(max-aspect-ratio: 1/1)" srcset="assets/hero-tall-b.jpg">
+      <img src="assets/hero-wide-b.jpg" alt="" loading="lazy">
+    </picture>
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-tags" id="hero-tags" aria-hidden="true"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-dip"></div>
+
+    <div class="wrap hero-copy">
       <p class="latin hero-kicker">Points, Miles &amp; the Journey</p>
-      <h1 class="serif hero-title">ポイントを、<br>上質な空の旅へ。</h1>
+      <h1 class="serif hero-title"><span class="ln"><span>ポイントを、</span></span><span class="ln"><span>上質な空の旅へ。</span></span></h1>
       <div class="hero-rule"></div>
       <p class="hero-lead">ポイントサイトとクレジットカードでマイルを貯め、ビジネスクラスを目指して旅をしている「けと」です。発信中のSNS、新着記事、お得な紹介リンクをここにまとめています。</p>
       <div class="hero-cta">
@@ -69,46 +109,73 @@
       </div>
     </div>
 
-    <div class="pass">
-      <div class="pass-bar"></div>
-      <div class="pass-main">
-        <div class="pass-head"><span class="latin">BOARDING PASS</span><span class="latin">KT 001</span></div>
-        <div class="pass-route">
-          <div><div class="latin pass-label">FROM</div><div class="serif pass-city">ポイント</div></div>
-          <svg width="44" height="20" viewBox="0 0 44 20" fill="none" stroke="#7A5C24" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 10h38M33 3l7 7-7 7"/></svg>
-          <div style="text-align:right"><div class="latin pass-label">TO</div><div class="serif pass-city">マイル</div></div>
+    <div class="hero-cap hero-cap-a" aria-hidden="true">
+      <p class="latin">Tokyo Haneda — blue hour</p>
+      <p class="serif">旅は、空港からはじまる。</p>
+    </div>
+    <div class="hero-cap hero-cap-b" aria-hidden="true">
+      <p class="latin">Take off</p>
+      <p class="serif">1ポイントずつ、空へ。</p>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span class="latin">Scroll</span><i></i></div>
+    <p class="hero-credit">3D：地図データ <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>（羽田空港）／飛行機・灯りはイメージ</p>
+  </div>
+</section>
+
+<!-- ===== 搭乗券（これまでの記録） ===== -->
+<section id="record" class="record" data-scene="pass">
+  <div class="wrap record-row">
+    <div class="record-copy">
+      <p class="latin kicker gold" data-reveal>BOARDING PASS</p>
+      <h2 class="serif h2" data-reveal>けとの、ここまでの記録</h2>
+      <p class="record-lead" data-reveal>2026年1月にポイ活を始めてから、実際に貯めたポイントと、いま持っているマイルです。</p>
+    </div>
+
+    <div class="pass-scene">
+      <div class="pass">
+        <div class="pass-bar"></div>
+        <div class="pass-main">
+          <div class="pass-head"><span class="latin">BOARDING PASS</span><span class="latin">KT 001</span></div>
+          <div class="pass-route">
+            <div><div class="latin pass-label">FROM</div><div class="serif pass-city">ポイント</div></div>
+            <svg class="pass-arrow" width="44" height="20" viewBox="0 0 44 20" fill="none" stroke="#7A5C24" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 10h38M33 3l7 7-7 7"/></svg>
+            <div style="text-align:right"><div class="latin pass-label">TO</div><div class="serif pass-city">マイル</div></div>
+          </div>
+          <div class="pass-meta">
+            <div><div class="latin pass-label">PASSENGER</div><b>けと</b></div>
+            <div><div class="latin pass-label">GOAL</div><b>ビジネスクラス</b></div>
+            <div><div class="latin pass-label">DREAM</div><b>Qスイート</b></div>
+          </div>
+          <div class="pass-barcode" aria-hidden="true"></div>
         </div>
-        <div class="pass-meta">
-          <div><div class="latin pass-label">PASSENGER</div><b>けと</b></div>
-          <div><div class="latin pass-label">GOAL</div><b>ビジネスクラス</b></div>
-          <div><div class="latin pass-label">DREAM</div><b>Qスイート</b></div>
+        <div class="pass-stub">
+          <div class="latin pass-label">POINTS EARNED</div>
+          <div class="serif pass-num">約144,500<small>円分</small></div>
+          <div class="pass-breakdown">
+            <div><span>モッピー</span><b>117,599P</b></div>
+            <div><span>ハピタス</span><b>19,874pt</b></div>
+            <div><span>ファンくる</span><b>約7,000円分</b></div>
+          </div>
+          <p class="pass-note">2026年1月にポイ活を始めてからの累計（1pt＝1円で換算。ファンくるは10pt＝1円）</p>
+          <div class="latin pass-label" style="margin-top:18px">MILES HELD</div>
+          <div class="serif pass-num">103,938<small>マイル</small></div>
+          <div class="pass-breakdown">
+            <div><span>JAL</span><b>95,078</b></div>
+            <div><span>アジアマイル</span><b>7,500</b></div>
+            <div><span>ANA</span><b>1,360</b></div>
+          </div>
+          <div class="latin pass-label" style="margin-top:18px">AWARD FLIGHTS</div>
+          <div class="serif pass-num">1<small>回</small></div>
         </div>
       </div>
-      <div class="pass-stub">
-        <div class="latin pass-label">POINTS EARNED</div>
-        <div class="serif pass-num">約144,500<small>円分</small></div>
-        <div class="pass-breakdown">
-          <div><span>モッピー</span><b>117,599P</b></div>
-          <div><span>ハピタス</span><b>19,874pt</b></div>
-          <div><span>ファンくる</span><b>約7,000円分</b></div>
-        </div>
-        <p class="pass-note">2026年1月にポイ活を始めてからの累計（1pt＝1円で換算。ファンくるは10pt＝1円）</p>
-        <div class="latin pass-label" style="margin-top:18px">MILES HELD</div>
-        <div class="serif pass-num">103,938<small>マイル</small></div>
-        <div class="pass-breakdown">
-          <div><span>JAL</span><b>95,078</b></div>
-          <div><span>アジアマイル</span><b>7,500</b></div>
-          <div><span>ANA</span><b>1,360</b></div>
-        </div>
-        <div class="latin pass-label" style="margin-top:18px">AWARD FLIGHTS</div>
-        <div class="serif pass-num">1<small>回</small></div>
-      </div>
+      <div class="pass-stamp" aria-hidden="true"><span class="latin">MILER</span><b class="latin">SINCE 2026</b><span class="latin">KETO</span></div>
     </div>
   </div>
 </section>
 
 <section id="sns" class="wrap sns">
-  <div class="card-lg">
+  <div class="card-lg" data-reveal>
     <div class="sns-head">
       <h2 class="serif">発信しているアカウント</h2>
       <span class="latin">Follow along</span>
@@ -117,11 +184,36 @@
   </div>
 </section>
 
+<!-- ===== 飛行機が横切る ===== -->
+<section class="flyby" data-scene="flyby" aria-label="1ポイントずつ、空へ近づく">
+  <div class="flyby-stage">
+    <div class="sky sky-a"></div><div class="sky sky-b"></div>
+    <div class="sun"></div>
+    <div class="clouds clouds-back"></div>
+    <svg class="trails" aria-hidden="true">
+      <defs>
+        <linearGradient id="trail-g1" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+        <linearGradient id="trail-g2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+        <linearGradient id="trail-g3" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".7"/></linearGradient>
+      </defs>
+      <path class="trail t1" stroke="url(#trail-g1)"/><path class="trail t2" stroke="url(#trail-g2)"/><path class="trail t3" stroke="url(#trail-g3)"/>
+    </svg>
+    <svg class="fly-plane fly-plane-far" aria-hidden="true"><use href="#plane-top"/></svg>
+    <svg class="fly-plane fly-plane-big" aria-hidden="true"><use href="#plane-top"/></svg>
+    <div class="clouds clouds-front"></div>
+    <div class="wrap flyby-copy">
+      <p class="latin">Cruising altitude</p>
+      <p class="serif flyby-title">1ポイントずつ、<br>空へ近づく。</p>
+      <p class="flyby-sub">毎日の小さなポイントが、いつかの一席になる。</p>
+    </div>
+  </div>
+</section>
+
 <section id="latest" class="wrap sec">
-  <p class="latin kicker">I — LATEST</p>
+  <p class="latin kicker" data-reveal>I — LATEST</p>
   <div class="sec-head">
     <div>
-      <h2 class="serif h2">新着投稿</h2>
+      <h2 class="serif h2" data-reveal>新着投稿</h2>
       <p class="sub">Instagramとnoteの新しい投稿が、毎日自動でここに並びます。<small>（最終更新：<span id="feed-updated"></span>）</small></p>
     </div>
     <div class="tabs" role="tablist" aria-label="投稿の種類" id="feed-tabs"></div>
@@ -129,11 +221,12 @@
   <div class="feed-grid" id="feed-grid"></div>
 </section>
 
-<section id="pickup" class="band">
+<section id="pickup" class="band" data-scene="board">
   <div class="wrap">
-    <p class="latin kicker gold">II — MONTHLY PICK UP</p>
+    <div class="board-head" aria-hidden="true"><span class="latin">DEPARTURES</span><span class="board-dots"><i></i><i></i><i></i></span><span class="latin">HIGH RATE</span></div>
+    <p class="latin kicker gold" data-reveal>II — MONTHLY PICK UP</p>
     <div class="sec-head">
-      <h2 class="serif h2"><span id="pick-month"></span>の高還元案件</h2>
+      <h2 class="serif h2" data-reveal><span id="pick-month"></span>の高還元案件</h2>
       <span class="band-meta">最終更新：<span id="pick-updated"></span>　｜　毎日更新</span>
     </div>
     <p class="band-lead">モッピーとハピタスの還元率を毎日記録し、ふだんより高くなっている案件をピックアップしています。</p>
@@ -142,42 +235,100 @@
   </div>
 </section>
 
-<section id="invite" class="wrap sec">
-  <p class="latin kicker">III — INVITATION</p>
-  <h2 class="serif h2">友達紹介リンク</h2>
+<div class="marquee" data-scene="marquee" aria-hidden="true">
+  <div class="marquee-track latin"><span>Points</span><i>✦</i><span>Miles</span><i>✦</i><span>Award flights</span><i>✦</i><span>Business class</span><i>✦</i><span>Hotels</span><i>✦</i><span>The journey</span><i>✦</i><span>Points</span><i>✦</i><span>Miles</span><i>✦</i><span>Award flights</span><i>✦</i><span>Business class</span><i>✦</i><span>Hotels</span><i>✦</i><span>The journey</span><i>✦</i></div>
+</div>
+
+<section id="invite" class="wrap sec sec-tight">
+  <p class="latin kicker" data-reveal>III — INVITATION</p>
+  <h2 class="serif h2" data-reveal>友達紹介リンク</h2>
   <p class="sub">下のボタンから登録すると、紹介特典つきで始められます。</p>
   <p class="pr-line"><span class="pr">PR</span>このセクションには紹介リンク（広告）が含まれます</p>
   <div class="invite-grid" id="invite-grid"></div>
 </section>
 
 <section id="reviews" class="wrap sec" hidden>
-  <p class="latin kicker">IV — FLIGHT REVIEWS</p>
-  <h2 class="serif h2">搭乗記</h2>
+  <p class="latin kicker" data-reveal>IV — FLIGHT REVIEWS</p>
+  <h2 class="serif h2" data-reveal>搭乗記</h2>
   <p class="sub">実際に乗った便の記録を、noteで書いています。</p>
   <div class="review-list" id="review-list"></div>
 </section>
 
+<!-- ===== 機内の窓から、外の世界へ（映像：けとが機内の窓から撮影） ===== -->
+<section class="window" data-scene="window" aria-label="窓の向こうへ">
+  <div class="window-stage">
+    <div class="window-box">
+      <video class="window-video" muted loop playsinline preload="none" poster="assets/window-poster.jpg" data-src="assets/window.mp4" aria-hidden="true"></video>
+    </div>
+    <div class="window-dark"></div>
+    <div class="window-copy">
+      <p class="latin">Window seat</p>
+      <p class="serif">窓の向こうへ。</p>
+    </div>
+    <p class="window-credit">映像：けとが機内の窓から撮影</p>
+    <div class="window-white"></div>
+  </div>
+</section>
+
+<section id="youtube" class="yt">
+  <div class="wrap">
+    <div class="yt-head">
+      <p class="latin kicker" data-reveal>V — ON YOUTUBE</p>
+      <p class="yt-logo" data-reveal><svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#0B524D"/><path d="M14 7l8 5-8 5z" fill="#E3CC98"/></svg><span class="latin">YouTube</span></p>
+      <h2 class="serif yt-title" data-reveal>けと｜医学生マイラーの旅</h2>
+      <p class="serif yt-tagline" data-reveal>空の旅と、ホテルと、日々のこと。</p>
+      <p class="yt-lead" data-reveal>YouTubeチャンネルをはじめます。飛行機の搭乗記、旅のVlog、ホテルステイ、日々のVlogを、落ち着いた映像で残していきます。</p>
+      <div class="yt-cta" id="yt-cta" data-reveal></div>
+    </div>
+
+    <ul class="yt-cats">
+      <li data-reveal><span class="latin">FLIGHT</span><b class="serif">搭乗記</b><small>座席・機内食・ラウンジ</small></li>
+      <li data-reveal><span class="latin">TRAVEL</span><b class="serif">旅のVlog</b><small>旅先の景色と、移動の時間</small></li>
+      <li data-reveal><span class="latin">HOTEL</span><b class="serif">ホテルステイ</b><small>客室と、ホテルでの過ごし方</small></li>
+      <li data-reveal><span class="latin">DAILY</span><b class="serif">日々のVlog</b><small>ふだんの日の記録</small></li>
+    </ul>
+
+    <article class="yt-first" data-scene="ytfirst">
+      <div class="yt-thumb">
+        <img src="assets/yt-hakone.jpg" alt="第1話のサムネイル：お酒と過ごす、一泊。箱根・「バーに泊まる」ホテル" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5l12 7-12 7z" fill="currentColor"/></svg></span>
+        <span class="yt-badge latin">COMING SOON</span>
+      </div>
+      <div class="yt-first-body">
+        <p class="latin yt-ep">EPISODE 01</p>
+        <h3 class="serif">箱根の「バーに泊まる」ホテルで、<span style="white-space:nowrap">1泊</span></h3>
+        <p>扉を開けると、そこはバー。フリーフローのお酒、貸切のスパ、窓ぎわの朝ごはんまで、箱根で過ごした1泊を記録しました。最後に、1泊でかかった費用もまとめています。</p>
+        <p class="yt-note">公開まで、もう少しお待ちください。</p>
+      </div>
+    </article>
+  </div>
+</section>
+
 <section id="guide" class="wrap sec">
-  <p class="latin kicker">V — THE ROUTE</p>
-  <h2 class="serif h2">はじめての方へ</h2>
+  <p class="latin kicker" data-reveal>VI — THE ROUTE</p>
+  <h2 class="serif h2" data-reveal>はじめての方へ</h2>
   <p class="sub">ポイ活から特典航空券まで、4つのステップで。</p>
-  <ol class="steps">
-    <li><div class="latin step-no">01</div><div class="serif step-title">ポイントサイトに登録</div><div class="step-body">上の紹介リンクから登録すると特典つき。</div></li>
-    <li><div class="latin step-no">02</div><div class="serif step-title">案件でポイントを貯める</div><div class="step-body">今月の高還元案件から始めるのがおすすめ。</div></li>
-    <li><div class="latin step-no">03</div><div class="serif step-title">マイルに交換</div><div class="step-body">基本はモッピーのポイントをJALマイルへ。交換率が上がるキャンペーンの時期がねらい目です。</div></li>
-    <li><div class="latin step-no">04</div><div class="serif step-title">特典航空券で旅へ</div><div class="step-body">乗った便の様子は搭乗記で。</div></li>
-  </ol>
+  <div class="route" data-scene="route">
+    <svg class="route-rail" aria-hidden="true"><path class="rail-dash"/><path class="rail-done"/></svg>
+    <svg class="route-plane" aria-hidden="true"><use href="#plane-icon"/></svg>
+    <ol class="steps">
+      <li><span class="route-node" aria-hidden="true"></span><div class="latin step-no">01</div><div class="serif step-title">ポイントサイトに登録</div><div class="step-body">上の紹介リンクから登録すると特典つき。</div></li>
+      <li><span class="route-node" aria-hidden="true"></span><div class="latin step-no">02</div><div class="serif step-title">案件でポイントを貯める</div><div class="step-body">今月の高還元案件から始めるのがおすすめ。</div></li>
+      <li><span class="route-node" aria-hidden="true"></span><div class="latin step-no">03</div><div class="serif step-title">マイルに交換</div><div class="step-body">基本はモッピーのポイントをJALマイルへ。交換率が上がるキャンペーンの時期がねらい目です。</div></li>
+      <li><span class="route-node" aria-hidden="true"></span><div class="latin step-no">04</div><div class="serif step-title">特典航空券で旅へ</div><div class="step-body">乗った便の様子は搭乗記で。</div></li>
+    </ol>
+  </div>
 </section>
 
 <section id="tool" class="wrap sec">
-  <div class="cta-band">
+  <div class="cta-band" data-reveal>
     <div>
       <h2 class="serif">この旅、<span style="white-space:nowrap">マイルで取るべき？</span></h2>
       <p>現金の価格と必要マイル数を入れるだけで、1マイルが何円の価値になるかを計算できる「マイル価値チェッカー」を作りました。無料・登録不要です。</p>
     </div>
     <a href="https://mile-value-checker.medical-mileage.workers.dev/" target="_blank" rel="noopener" class="btn-gold">1マイルの価値を計算する</a>
   </div>
-  <div class="cta-band" style="margin-top:20px">
+  <div class="cta-band" style="margin-top:20px" data-reveal>
     <div>
       <h2 class="serif">その特典航空券、<span style="white-space:nowrap">いつ予約が開く？</span></h2>
       <p>搭乗日を入れるだけで、特典航空券の予約が始まる日時（ANAは355日前の9時、JALは360日前の0時）を出して、カレンダーに通知を入れられる「特典ひらく日カレンダー」。往路だけ片道で先に取ると何日早く動けるかもわかります。無料・登録不要です。</p>
@@ -187,10 +338,10 @@
 </section>
 
 <section id="profile" class="wrap sec">
-  <p class="latin kicker">VI — PROFILE</p>
-  <h2 class="serif h2">けとについて</h2>
+  <p class="latin kicker" data-reveal>VII — PROFILE</p>
+  <h2 class="serif h2" data-reveal>けとについて</h2>
   <div class="profile-row">
-    <div class="profile-card">
+    <div class="profile-card" data-reveal>
       <img src="profile.png" alt="けとのプロフィール画像" width="120" height="120" class="avatar">
       <div>
         <div class="serif profile-name">けと</div>
@@ -202,11 +353,12 @@
     </div>
     <div class="timeline-wrap">
       <h3 class="serif">ポイ活のあゆみ</h3>
-      <ol class="timeline">
+      <ol class="timeline" data-scene="timeline">
         <li><span class="tl-mark"></span><div><div class="latin tl-when">START</div><div class="tl-title">ポイ活をスタート</div><div class="tl-body">飛行機が好きで、ビジネスクラスやファーストクラスに憧れを持ち、ポイ活の素晴らしさを知る</div></div></li>
         <li><span class="tl-mark"></span><div><div class="latin tl-when">2026.1</div><div class="tl-title">初めてのポイ活</div><div class="tl-body">モッピーにてクレジットカード発行で初めてのポイ活</div></div></li>
         <li><span class="tl-mark"></span><div><div class="latin tl-when">2026.5</div><div class="tl-title">noteで発信を開始</div></div></li>
         <li><span class="tl-mark"></span><div><div class="latin tl-when">2026.8</div><div class="tl-title">はじめての特典航空券</div><div class="tl-body">アジアマイルを使用して羽田－福岡線のエコノミークラスを発券</div></div></li>
+        <li><span class="tl-mark"></span><div><div class="latin tl-when">2026.12</div><div class="tl-title">YouTubeチャンネルを開設</div><div class="tl-body">旅とホテルの映像を残す「けと｜医学生マイラーの旅」</div></div></li>
         <li><span class="tl-mark"></span><div><div class="latin tl-when">NOW</div><div class="tl-title">いまの目標</div><div class="tl-body">カタール航空のQスイートを目指して</div></div></li>
       </ol>
     </div>
@@ -214,7 +366,7 @@
 </section>
 
 <section class="wrap sec">
-  <div class="cta-band">
+  <div class="cta-band" data-reveal>
     <div>
       <h2 class="serif">航空券セール速報を受け取る</h2>
       <p>セール情報や高還元キャンペーンは、Threadsでいち早くお届けしています。</p>
@@ -225,13 +377,20 @@
 </main>
 
 <footer class="site-footer">
+  <div class="landing" data-scene="landing" aria-hidden="true">
+    <svg class="landing-plane"><use href="#plane-icon"/></svg>
+    <span class="landing-runway"></span>
+    <p class="latin">Thank you for flying.</p>
+  </div>
   <div class="wrap footer-row">
     <div>
       <div class="serif footer-name">けと｜医学生マイラー</div>
       <p>当サイトは紹介リンク・アフィリエイトリンクを含みます。キャンペーン内容や特典は変更されることがあるため、最新情報は各公式サイトでご確認ください。</p>
+      <p>トップの3Dの地図データ：<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>（ODbL）。飛行機・灯り・機体の色はイメージで、特定の航空会社のものではありません。</p>
     </div>
     <nav aria-label="フッターメニュー">
       <a href="#profile">プロフィール</a>
+      <a href="guides/">ガイド一覧</a>
       <a href="contact.html">お問い合わせ・運営者情報</a>
       <a href="privacy.html">プライバシーポリシー</a>
     </nav>
