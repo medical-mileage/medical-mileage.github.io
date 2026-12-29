@@ -4,12 +4,12 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-29';
+  var pickUpdated = '2026-12-30';
   var picks = [
     { rank: '01', site: 'ハピタス', name: 'ビックカメラ.com', now: '5.0%', usual: '2.0%', up: 'いつもの約2.5倍', href: 'https://hapitas.jp/item/detail/itemid/41471/' },
-    { rank: '02', site: 'モッピー', name: '三井住友銀行 Olive', now: '24,000P', usual: '12,000P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' },
-    { rank: '03', site: 'ハピタス', name: 'JCBカードW（39歳以下限定）', now: '15,000pt', usual: '8,000pt', up: 'いつもの約1.9倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
-    { rank: '04', site: 'モッピー', name: 'ビックカメラ.com', now: '5.0%', usual: '2.8%', up: 'いつもの約1.8倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=1066' }
+    { rank: '02', site: 'ハピタス', name: 'JCBカードW（39歳以下限定）', now: '18,000pt', usual: '8,000pt', up: 'いつもの約2.3倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
+    { rank: '03', site: 'モッピー', name: '三井住友銀行 Olive', now: '24,000P', usual: '12,000P', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/ad/detail.php?site_id=155058' },
+    { rank: '04', site: 'モッピー', name: 'ビックカメラ.com', now: '5.5%', usual: '2.8%', up: 'いつもの約2.0倍', href: 'https://pc.moppy.jp/shopping/detail.php?site_id=1066' }
   ];
   // PICKUP-DATA-END
 
