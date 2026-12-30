@@ -4,7 +4,7 @@ window.SITE_DATA = (function () {
 
   // PICKUP-DATA-START（ポイ活還元率トラッカーの「比較」シートから毎日更新）
   var pickMonth = '12月';
-  var pickUpdated = '2026-12-30';
+  var pickUpdated = '2026-12-31';
   var picks = [
     { rank: '01', site: 'ハピタス', name: 'ビックカメラ.com', now: '5.0%', usual: '2.0%', up: 'いつもの約2.5倍', href: 'https://hapitas.jp/item/detail/itemid/41471/' },
     { rank: '02', site: 'ハピタス', name: 'JCBカードW（39歳以下限定）', now: '18,000pt', usual: '8,000pt', up: 'いつもの約2.3倍', href: 'https://hapitas.jp/item/detail/itemid/73806/' },
