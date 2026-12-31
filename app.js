@@ -24,7 +24,7 @@
     { name: 'Instagram', desc: '旅とマイルの写真・図解', icon: ICON.camera, href: 'https://www.instagram.com/medical_mileage/' },
     { name: 'Threads', desc: '航空券セール・航空ニュース速報', icon: ICON.at, href: 'https://www.threads.com/@medical_mileage' },
     { name: 'YouTube', desc: '搭乗記・旅とホテルのVlog', icon: ICON.play, href: YOUTUBE.url, soon: !YOUTUBE.live },
-    { name: 'note', desc: 'ポイ活解説・搭乗記', icon: ICON.pen, href: 'https://note.com/kentytimes_com' },
+    { name: 'note', desc: 'ポイ活解説・搭乗記', icon: ICON.pen, href: 'https://note.com/medical_mileage' },
     { name: 'Facebook', desc: '旅とマイルの写真・図解', icon: ICON.people, href: 'https://www.facebook.com/profile.php?id=61590766454202' },
     { name: '楽天ROOM', desc: '旅・飛行機グッズ', icon: ICON.bag, href: 'https://room.rakuten.co.jp/room_0b385471fb/items' }
   ];

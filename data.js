@@ -28,8 +28,8 @@ window.SITE_DATA = (function () {
     { source: 'Instagram', date: '2026.12.27', isNew: true, title: 'モッピーのポイント交換が、12月28日（月）15:00から1月4日（月）12:00まで止まります', href: 'https://www.instagram.com/p/Dhc-yNLD9eh/' },
     { source: 'Instagram', date: '2026.12.27', isNew: true, title: '同じJALのビジネスクラスでも、横になれない席があるって知っていましたか？', href: 'https://www.instagram.com/reel/Dhc4Ns6KzBc/' },
     { source: 'Instagram', date: '2026.12.26', isNew: true, title: '飛行機の座席の「知ってた？」、全部で何話あるか知っていますか？', href: 'https://www.instagram.com/p/DhaTeufj-j6/' },
-    { source: 'note', date: '2026.12.25', isNew: true, title: '【1月1日から100Wh】年末年始の帰りの便で持ち込めないモバイルバッテリーの見分け方', href: 'https://note.com/kentytimes_com/n/n724cf42e8e70' },
-    { source: 'note', date: '2026.12.25', isNew: true, title: '【大雪で欠航】ホテル代は原則自腹。欠航前に手数料0円で動く方法｜国内線6社のルール', href: 'https://note.com/kentytimes_com/n/nf87c2c937583' },
+    { source: 'note', date: '2026.12.25', isNew: true, title: '【1月1日から100Wh】年末年始の帰りの便で持ち込めないモバイルバッテリーの見分け方', href: 'https://note.com/medical_mileage/n/n724cf42e8e70' },
+    { source: 'note', date: '2026.12.25', isNew: true, title: '【大雪で欠航】ホテル代は原則自腹。欠航前に手数料0円で動く方法｜国内線6社のルール', href: 'https://note.com/medical_mileage/n/nf87c2c937583' },
     { source: 'Instagram', date: '2026.12.25', isNew: true, title: '年末年始の飛行機、席を選ぶ前に知っておきたい5つ、知っていますか？', href: 'https://www.instagram.com/reel/DhXukzGt2HP/' },
     { source: 'Instagram', date: '2026.12.24', isNew: false, title: 'エコノミーの1列がベッドになる席、ユナイテッド航空にも来るって知っていましたか？', href: 'https://www.instagram.com/reel/DhVJx_HgERG/' },
     { source: 'Instagram', date: '2026.12.23', isNew: false, title: '同じ787のエコノミーでも、横に並ぶ席の数が違うって知っていましたか？', href: 'https://www.instagram.com/reel/DhSk_KQPAAO/' },
@@ -42,8 +42,8 @@ window.SITE_DATA = (function () {
 
   // REVIEWS-DATA-START（noteの実際の搭乗記だけ。空ならセクションごと非表示）
   var reviews = [
-    { cls: 'エコノミー', title: '学生航空券でドイツへ｜キャセイパシフィック航空・香港乗り継ぎのリアルな搭乗記', date: '2026.10.06', href: 'https://note.com/kentytimes_com/n/n89790e8b08cd' },
-    { cls: 'エコノミー', title: 'アジアマイルの特典航空券でJALに搭乗｜医学生の福岡弾丸搭乗記', date: '2026.08.24', href: 'https://note.com/kentytimes_com/n/n90f18dbd7dff' }
+    { cls: 'エコノミー', title: '学生航空券でドイツへ｜キャセイパシフィック航空・香港乗り継ぎのリアルな搭乗記', date: '2026.10.06', href: 'https://note.com/medical_mileage/n/n89790e8b08cd' },
+    { cls: 'エコノミー', title: 'アジアマイルの特典航空券でJALに搭乗｜医学生の福岡弾丸搭乗記', date: '2026.08.24', href: 'https://note.com/medical_mileage/n/n90f18dbd7dff' }
   ];
   // REVIEWS-DATA-END
 
